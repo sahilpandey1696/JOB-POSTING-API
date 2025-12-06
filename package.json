@@ -1,7 +1,7 @@
 {
   "name": "job-postings-api",
   "version": "1.0.0",
-  "description": "Job Postings API for Swedish Public Employment Service",
+  "description": "Job Postings API",
   "main": "src/server.js",
   "directories": {
     "test": "tests"

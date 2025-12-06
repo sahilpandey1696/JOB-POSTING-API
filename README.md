@@ -110,7 +110,7 @@ DELETE /api/job-postings/:id
 
 1. Clone the repository
    ```bash
-   git clone https://github.com/yourusername/job-postings-api.git
+   git clone https://github.com/sahilpandey1696/job-postings-api.git
    cd job-postings-api
    ```
 
@@ -130,7 +130,7 @@ DELETE /api/job-postings/:id
 
 1. Clone the repository
    ```bash
-   git clone https://github.com/yourusername/job-postings-api.git
+   git clone https://github.com/sahilpandey1696/job-postings-api.git
    cd job-postings-api
    ```
 

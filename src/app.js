@@ -2,6 +2,8 @@ const express = require('express');
 const cors = require('cors');
 const helmet = require('helmet');
 const jobRoutes = require('./routes/job-routes');
+const { notFoundHandler, errorHandler } = require('./middleware/error-middleware');
+const { formatSuccessResponse } = require('./utils/response-formatter');
 
 const app = express();
 
@@ -16,21 +18,13 @@ app.use('/api', jobRoutes);
 
 // Health check endpoint
 app.get('/health', (req, res) => {
-  res.status(200).json({ status: 'ok' });
+  res.status(200).json(formatSuccessResponse({ status: 'ok' }));
 });
 
 // 404 handler
-app.use((req, res) => {
-  res.status(404).json({ error: 'Not Found' });
-});
+app.use(notFoundHandler);
 
 // Error handler
-app.use((err, req, res, next) => {
-  console.error(err.stack);
-  res.status(500).json({ 
-    error: 'Internal Server Error',
-    message: process.env.NODE_ENV === 'development' ? err.message : undefined 
-  });
-});
+app.use(errorHandler);
 
 module.exports = app;

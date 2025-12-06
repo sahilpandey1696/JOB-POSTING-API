@@ -3,8 +3,9 @@ const mongoose = require('mongoose');
 const app = require('./app');
 const { connectDB } = require('./config/db');
 const { initializeDatabase } = require('./utils/db-initializer');
+const config = require('./config/config');
 
-const PORT = process.env.PORT || 3000;
+const PORT = config.server.port;
 
 // Connect to MongoDB
 connectDB()
