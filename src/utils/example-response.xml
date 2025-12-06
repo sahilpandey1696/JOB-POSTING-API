@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jobPostings>
+  <jobPosting>
+    <title>Senior Fullstack Developer</title>
+    <description>Work with Next.js, Node.js, AWS and other modern technologies to build scalable web applications.</description>
+    <url>https://example.com/jobs/1</url>
+    <company>Tech Innovators Inc.</company>
+    <location>Stockholm, Sweden</location>
+    <salary>45,000 - 65,000 SEK monthly</salary>
+  </jobPosting>
+  <jobPosting>
+    <title>Frontend Developer</title>
+    <description>Create beautiful user interfaces using React and TypeScript. Experience with state management libraries is a plus.</description>
+    <url>https://example.com/jobs/2</url>
+    <company>Digital Solutions AB</company>
+    <location>Gothenburg, Sweden</location>
+    <salary>35,000 - 45,000 SEK monthly</salary>
+  </jobPosting>
+  <jobPosting>
+    <title>Backend Developer</title>
+    <description>Develop and maintain RESTful APIs using Node.js, Express, and MongoDB.</description>
+    <url>https://example.com/jobs/3</url>
+    <company>ServerSide Solutions</company>
+    <location>Malmö, Sweden</location>
+    <salary>40,000 - 50,000 SEK monthly</salary>
+  </jobPosting>
+  <jobPosting>
+    <title>DevOps Engineer</title>
+    <description>Manage infrastructure and deployment pipelines using Docker, Kubernetes, and AWS.</description>
+    <url>https://example.com/jobs/4</url>
+    <company>CloudOps AB</company>
+    <location>Remote, Sweden</location>
+    <salary>45,000 - 60,000 SEK monthly</salary>
+  </jobPosting>
+  <jobPosting>
+    <title>Data Scientist</title>
+    <description>Analyze large datasets and build machine learning models to derive insights and predictions.</description>
+    <url>https://example.com/jobs/5</url>
+    <company>Data Insights Sweden</company>
+    <location>Uppsala, Sweden</location>
+    <salary>40,000 - 55,000 SEK monthly</salary>
+  </jobPosting>
+</jobPostings>
