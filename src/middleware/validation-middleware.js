@@ -50,19 +50,23 @@ exports.validateMongoId = (req, res, next) => {
 
 // Validate pagination parameters
 exports.validatePagination = (req, res, next) => {
-  const page = parseInt(req.query.page, 10);
-  const pageSize = parseInt(req.query.pageSize, 10);
-  
-  if (page !== undefined && (isNaN(page) || page < 1)) {
-    return res.status(400).json({
-      error: 'Page must be a positive integer'
-    });
+  // Only validate if parameters are present
+  if (req.query.page !== undefined) {
+    const page = parseInt(req.query.page, 10);
+    if (isNaN(page) || page < 1) {
+      return res.status(400).json({
+        error: 'Page must be a positive integer'
+      });
+    }
   }
   
-  if (pageSize !== undefined && (isNaN(pageSize) || pageSize < 1 || pageSize > 100)) {
-    return res.status(400).json({
-      error: 'Page size must be between 1 and 100'
-    });
+  if (req.query.pageSize !== undefined) {
+    const pageSize = parseInt(req.query.pageSize, 10);
+    if (isNaN(pageSize) || pageSize < 1 || pageSize > 100) {
+      return res.status(400).json({
+        error: 'Page size must be between 1 and 100'
+      });
+    }
   }
   
   next();

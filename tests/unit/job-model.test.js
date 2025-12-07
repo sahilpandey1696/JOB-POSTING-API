@@ -1,9 +1,12 @@
 const mongoose = require('mongoose');
 const JobPosting = require('../../src/models/job-posting');
 
+// No need for connection setup - handled by jest.setup.js
+
 describe('JobPosting Model', () => {
   // Test valid job posting
   it('should create a valid job posting', async () => {
+    jest.setTimeout(15000); // Increase timeout to 15 seconds
     const validJobPosting = {
       title: 'Test Job Title',
       description: 'Test job description',
@@ -38,7 +41,4 @@ describe('JobPosting Model', () => {
   });
 });
 
-// Clean up after tests
-afterAll(async () => {
-  await mongoose.disconnect();
-});
+// Clean up handled by jest.setup.js

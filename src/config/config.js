@@ -14,10 +14,6 @@ module.exports = {
   // Database config
   database: {
     uri: process.env.MONGODB_URI || 'mongodb://localhost:27017/job-postings',
-    options: {
-      useNewUrlParser: true,
-      useUnifiedTopology: true
-    }
   },
   
   // API config
